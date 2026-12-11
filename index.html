@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090d" />
+    <meta
+      name="description"
+      content="The final countdown is on. One photo. One deadline. December 20."
+    />
+    <title>The Final Countdown — December 20</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="poster">
+      <div class="poster__grain" aria-hidden="true"></div>
+      <div class="poster__glow poster__glow--red" aria-hidden="true"></div>
+      <div class="poster__glow poster__glow--blue" aria-hidden="true"></div>
+
+      <header class="topline">
+        <a class="wordmark" href="#" aria-label="The Final Countdown home">
+          <span class="wordmark__symbol" aria-hidden="true">T<span>×</span></span>
+          <span class="wordmark__name">T-X TIMER</span>
+        </a>
+        <span class="topline__status"><span></span> MISSION IN PROGRESS</span>
+      </header>
+
+      <section class="mission" aria-labelledby="headline">
+        <p class="eyebrow"><span class="eyebrow__line"></span> THE DEADLINE APPROACHES</p>
+        <h1 id="headline">THE FINAL<br /><span>COUNTDOWN</span></h1>
+        <p class="mission__copy">
+          Show us your take on the bicep-heart pose.<br class="desktop-break" />
+          Send your picture by <strong id="deadline-label">December 20</strong>.
+        </p>
+
+        <div class="countdown" role="timer" aria-label="Countdown to December 20">
+          <div class="countdown__unit">
+            <span class="countdown__number" id="days">00</span>
+            <span class="countdown__label">DAYS</span>
+          </div>
+          <span class="countdown__separator" aria-hidden="true">:</span>
+          <div class="countdown__unit">
+            <span class="countdown__number" id="hours">00</span>
+            <span class="countdown__label">HOURS</span>
+          </div>
+          <span class="countdown__separator" aria-hidden="true">:</span>
+          <div class="countdown__unit">
+            <span class="countdown__number" id="minutes">00</span>
+            <span class="countdown__label">MINUTES</span>
+          </div>
+          <span class="countdown__separator countdown__separator--seconds" aria-hidden="true">:</span>
+          <div class="countdown__unit countdown__unit--seconds">
+            <span class="countdown__number" id="seconds">00</span>
+            <span class="countdown__label">SECONDS</span>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 7.5A1.5 1.5 0 0 1 5.5 6h2l1.2-1.5h6.6L16.5 6h2A1.5 1.5 0 0 1 20 7.5v10a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5v-10Z" />
+              <circle cx="12" cy="12.5" r="3.5" />
+            </svg>
+          </div>
+          <div class="mission-card__text">
+            <span class="mission-card__label">YOUR MISSION</span>
+            <strong>Send a photo recreating the bicep-heart pose</strong>
+          </div>
+          <span class="mission-card__index">01 / 01</span>
+        </div>
+
+        <button class="share-button" id="share-button" type="button">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 13V3m0 0L6.5 6.5M10 3l3.5 3.5M4 11v4.5A1.5 1.5 0 0 0 5.5 17h9a1.5 1.5 0 0 0 1.5-1.5V11" />
+          </svg>
+          <span>SHARE THE COUNTDOWN</span>
+        </button>
+        <p class="share-status" id="share-status" aria-live="polite"></p>
+      </section>
+
+      <footer class="footer">
+        <span>THE CLOCK IS TICKING</span>
+        <span class="footer__coordinates">DEC <span id="footer-year"></span> · YOUR LOCAL TIME</span>
+      </footer>
+    </main>
+  </body>
+</html>
