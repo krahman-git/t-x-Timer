@@ -299,7 +299,7 @@ h1 span {
   position: relative;
   margin: 0;
   overflow: hidden;
-  aspect-ratio: 5 / 4;
+  aspect-ratio: 1;
   background:
     radial-gradient(circle at 50% 35%, rgb(239 51 59 / 16%), transparent 55%),
     linear-gradient(rgb(255 255 255 / 4%) 1px, transparent 1px) 0 0 / 20px 20px,
@@ -307,30 +307,24 @@ h1 span {
     #0b0c11;
 }
 
-.pose__art {
+.pose__photo {
   position: absolute;
-  inset: 9% 6% -2px;
-  width: 88%;
-  height: calc(91% + 2px);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.05) contrast(1.05);
 }
 
-.pose__arms path {
-  stroke: #f5f3f0;
-  stroke-linejoin: round;
-  stroke-width: 2.4;
-}
-
-.pose__detail path {
-  fill: none;
-  stroke: rgb(245 243 240 / 45%);
-  stroke-linecap: round;
-  stroke-width: 1.6;
-}
-
-.pose__heart {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: heartbeat 1.6s ease-in-out infinite;
+.pose__frame::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background:
+    repeating-linear-gradient(0deg, rgb(0 0 0 / 12%) 0 1px, transparent 1px 3px),
+    linear-gradient(transparent 70%, rgb(8 9 13 / 75%));
+  content: "";
+  pointer-events: none;
 }
 
 .pose__corner {
@@ -357,28 +351,14 @@ h1 span {
   pointer-events: none;
 }
 
-.pose__tag {
-  position: absolute;
-  z-index: 3;
-  padding: 3px 6px;
-  border: 1px solid rgb(239 51 59 / 55%);
-  background: rgb(8 9 13 / 80%);
-  color: #ff8a8e;
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  white-space: nowrap;
-}
-
-.pose__tag--heart { top: 14%; right: 9%; }
-.pose__tag--flex { bottom: 22%; left: 9%; }
-
 .pose__caption {
   position: absolute;
   z-index: 3;
-  top: 13px;
-  left: 30px;
-  color: #77777e;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  color: #c6c5c6;
+  text-align: center;
   font-size: 7px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -441,13 +421,6 @@ h1 span {
 
 .pose__bonus span {
   color: #6f9bff;
-}
-
-@keyframes heartbeat {
-  0%, 100% { transform: scale(1); opacity: 0.85; }
-  15% { transform: scale(1.08); opacity: 1; }
-  30% { transform: scale(0.98); }
-  45% { transform: scale(1.05); opacity: 1; }
 }
 
 @keyframes scan {
