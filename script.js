@@ -48,7 +48,7 @@ document.querySelector("#share-button").addEventListener("click", async () => {
   const status = document.querySelector("#share-status");
   const shareData = {
     title: document.title,
-    text: "The final countdown is on. Your mission ends December 20.",
+    text: "The bicep countdown is on. Your mission ends December 20.",
     url: window.location.href,
   };
 
